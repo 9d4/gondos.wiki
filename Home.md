@@ -18,4 +18,4 @@ So then I use struct mapping for each layer instead. The infra has its own model
 You're repeating yourself then? Yes but just read [this blog post](https://threedots.tech/post/things-to-know-about-dry/).
 I was in that situation.
 At least we're using code generation, which In practice I just created model for domain, and the rest is done using code generation.
-api/ and graph/ is generated from schema.
+api/ and graph/ is generated from schema, mysql model is generated using [go-jet](//github.com/go-jet/jet)
